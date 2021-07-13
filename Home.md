@@ -2,6 +2,10 @@
 
 ## What's New
 
+### API docs
+
+The [Swagger/Open API JSON files](https://open-horizon.github.io/docs/api/) have been enhanced with an interactive API explorer.
+
 ### Secrets Manager
 
 ## Features
