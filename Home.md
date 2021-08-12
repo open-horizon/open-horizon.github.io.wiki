@@ -8,6 +8,8 @@ The [Swagger/Open API JSON files](https://open-horizon.github.io/docs/api/) have
 
 ### Secrets Manager
 
+First pass at documentation of [Secrets Manager](https://open-horizon.github.io/docs/getting_started/overview_sm.html).
+
 ## Features
 
 ### Logical Components
