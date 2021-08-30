@@ -28,5 +28,5 @@ First pass at documentation of [Secrets Manager](https://open-horizon.github.io/
 
 ## Documentation style guide
 
-### Best practices for Open Horizon documentation
+### [Best practices] for Open Horizon documentation
 
