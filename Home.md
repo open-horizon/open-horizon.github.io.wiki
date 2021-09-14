@@ -26,6 +26,8 @@ First pass at documentation of [Secrets Manager](https://open-horizon.github.io/
 
 #### Management Hub - SDO (FIDO Device Onboarding)
 
+#### Management Hub - Vault
+
 ## Documentation style guide
 
 ### [Best practices] for Open Horizon documentation
