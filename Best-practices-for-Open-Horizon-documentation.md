@@ -16,6 +16,15 @@
 
 ## Modules and components
 
+## Information Architecture
+
+* Personas will be created (ex. app dev, model dev, admin, DevSecNetOps, architect)
+* User journeys will be identified based on personas
+* Breadcrumbs will be used to allow section identification and navigation within a section
+* Titles will reflect the page content
+* og-meta tags will be used for: social media sharing, SEO optimization, machine-readability
+* Jekyll theme will be updated for usability, accessibility, responsive web design (something like [CDS](https://www.carbondesignsystem.com/), ideally)
+
 ## Contributions
 
 NOTE: Most of this content should be moved to the project profile section instead of residing in a single repository.
