@@ -14,6 +14,8 @@
   * Second year example: Copyright Foo, 2020 - 2021
 * When referring to persons or groups who use Open Horizon, do not use the words "customer" or "user".  Instead, use "adopter".
 
+## Modules and components
+
 ## Contributions
 
 NOTE: Most of this content should be moved to the project profile section instead of residing in a single repository.
