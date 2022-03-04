@@ -25,6 +25,12 @@
 * og-meta tags will be used for: social media sharing, SEO optimization, machine-readability
 * Jekyll theme will be updated for usability, accessibility, responsive web design (something like [CDS](https://www.carbondesignsystem.com/), ideally)
 
+## Re-usability
+
+* All proper names and trademarks will be inserted via variables
+* Environment- and feature-specific sections will be surrounded by conditional rendering tags
+* Headers, footers, navigation will be included at page generation and not embedded
+
 ## Contributions
 
 NOTE: Most of this content should be moved to the project profile section instead of residing in a single repository.
