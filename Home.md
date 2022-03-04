@@ -14,19 +14,19 @@ First pass at documentation of [Secrets Manager](https://open-horizon.github.io/
 
 ### Logical Components
 
-#### Anax Agent
+#### Anax Agent (Device and Cluster Agents, both native binaries and containerized)
 
-#### Management Hub - Exchange
+#### Management Hub - Exchange (APIs)
 
 #### Management Hub - Switchboard
 
-#### Management Hub - AgBot
+#### Management Hub - AgBot (Agreement Bot)
 
-#### Management Hub - MMS
+#### Management Hub - MMS (Model Management System, comprised of CSS - Content Sync Service and ESS - Edge Sync Service)
 
-#### Management Hub - SDO (FIDO Device Onboarding)
+#### Management Hub - SDO (FIDO Device Onboarding, or FDO)
 
-#### Management Hub - Vault
+#### Management Hub - Vault (Secrets Manager)
 
 ## Documentation style guide
 
