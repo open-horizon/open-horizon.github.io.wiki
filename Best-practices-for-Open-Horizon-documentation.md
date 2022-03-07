@@ -32,5 +32,18 @@
 * Headers, footers, navigation will be included at page generation and not embedded
 
 ## Contributions
+* Always open an issue before beginning to contribute. No bare PRs, please.
+* Try to use the appropriate issue template. If unsure, just ask in the chat room.
+* Make issues as atomic as possible. Do not put unrelated bugs into a single issue.
+* When working on an issue, follow the standard process of:
+* - Forking the repo
+* - Creating a local branch with the issue in the format issue-###
+* - Commit often, each time with the -s or --sign-off flag
+* - Test your committed code before creating a PR. If unsure how to test, ask in the chat room.
+* - Create the PR by prefixing the title with Issue: ## - <title of PR less than 72 characters>
+* - Label the PR with the same labels as the issue
+* - "at" mention one or more Maintainers in a PR comment, and assign it to them if you can.
+* - Link the PR to the issue.
+* - Be prepared to answer any questions and make any changes.
 
 NOTE: Most of this content should be moved to the project profile section instead of residing in a single repository.
