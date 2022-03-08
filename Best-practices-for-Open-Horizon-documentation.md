@@ -1,11 +1,11 @@
 ## Grammar
 
 * Copy should be written in the third-person, active voice
-* Identify and replace Latin-based content (i.e. and etc, for example)
 * Identify and replace "and/or" and related compound joining word/phrases
 
 ## Styles
 
+* Identify and replace Latin-based content (i.e. and etc, for example)
 * Headlines and titles should only have the first word and proper nouns capitalized
 * Sequences and steps should be enumerated ... using numbered points for each
 * Identify and replace directional content
