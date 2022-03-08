@@ -5,7 +5,7 @@
 
 ## Styles
 
-* Identify and replace Latin-based content (i.e. and etc, for example)
+* Identify and replace Latin-based content (for example: "i.e." should be "that is"; "e.g." should be "for example"; "etc." should be "and so on")
 * Headlines and titles should only have the first word and proper nouns capitalized
 * Sequences and steps should be enumerated ... using numbered points for each
 * Identify and replace directional content
