@@ -40,6 +40,11 @@
 * Environment- and feature-specific sections will be surrounded by conditional rendering tags
 * Headers, footers, navigation will be included at page generation and not embedded
 
+## Performance and Optimization
+
+* All images should be optimized for the web (72 dpi) with the exception of the images in the `artwork` repository which are optimized for print
+* All text-based markup (JS, CSS, SVG) should be minified
+
 ## Contributions
 * Always open an issue before beginning to contribute. No bare PRs, please.
 * Try to use the appropriate issue template. If unsure, just ask in the chat room.
