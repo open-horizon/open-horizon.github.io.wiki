@@ -11,9 +11,9 @@
 * Identify and replace directional content
 * Identify and replace visual cues
 * Identify and replace jargon and cultural references
-* Mark up all external links with a target and `externalLink` className:
+* Mark up all external links with a target and `externalLink` className, for example:
   ```
-  [Kubernetes debugging](https://kubernetes.io/){:target="_blank"}{: .externalLink}
+  [Kubernetes debugging](https://kubernetes.io/)**{:target="_blank"}{: .externalLink}**
   ```
 
 ## Conventions
