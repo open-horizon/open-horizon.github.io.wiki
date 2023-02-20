@@ -12,9 +12,10 @@
 * Identify and replace visual cues
 * Identify and replace jargon and cultural references
 * Mark up all external links with a target and `externalLink` className, for example:
-  ```
+  ```text
   [Kubernetes debugging](https://kubernetes.io/){:target="_blank"}{: .externalLink}
   ```
+* End all code blocks with `{: codeblock}` on a new line at the same indent level.
 
 ## Conventions
 
