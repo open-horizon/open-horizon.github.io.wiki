@@ -12,10 +12,12 @@
 * Identify and replace visual cues
 * Identify and replace jargon and cultural references
 * Mark up all external links with a target and `externalLink` className, for example:
-  ```text
-  [Kubernetes debugging](https://kubernetes.io/){:target="_blank"}{: .externalLink}
-  ```
+   ```text
+   [Kubernetes debugging ](https://kubernetes.io/){:target="_blank"}{: .externalLink}
+   ```
+   And don't forget to leave a space in the linked text _after_ the last character so that the glyph isn't butting up against the hyperlink.
 * End all code blocks with `{: codeblock}` on a new line at the same indent level.
+* Update the `lastupdated: "2023-02-24"` front matter date on the top of the file (with the date when you touch the file)
 
 ## Conventions
 
